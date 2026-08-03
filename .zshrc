@@ -44,7 +44,6 @@ alias c='clear'
 # Shell integrations
 eval "$(fzf --zsh)"
 eval "$(starship init zsh)"
-eval "$(mise activate zsh)"
 
 # Check that the function `starship_zle-keymap-select()` is defined.
 # xref: https://github.com/starship/starship/issues/3418
@@ -54,3 +53,9 @@ type starship_zle-keymap-select >/dev/null || \
     eval "$(/usr/local/bin/starship init zsh)"
   }
 export PATH=/home/abil/.local/bin:$PATH
+
+eval "$(mise activate zsh)"
+
+APPINVENTOR=/usr/google/appinventor/commands-for-Appinventor
+export PATH=$PATH:$APPINVENTOR
+
