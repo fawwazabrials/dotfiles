@@ -17,3 +17,17 @@ for i = 1, 9 do
     end
   end, { desc = "Go to open file " .. i })
 end
+
+-- Show Markdown with styled headings, tables and checkboxes
+vim.pack.add({ "https://github.com/MeanderingProgrammer/render-markdown.nvim" })
+require("render-markdown").setup({
+  latex = { enabled = false }, -- math needs extra tools
+  overrides = { buftype = { nofile = { enabled = false } } }, -- not in popups
+})
+
+-- Line showing the block the cursor is in
+require("mini.indentscope").setup()
+
+-- Cursor leaves a trail when it jumps
+vim.pack.add({ "https://github.com/sphamba/smear-cursor.nvim" })
+require("smear_cursor").setup()
