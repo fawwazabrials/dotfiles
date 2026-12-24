@@ -1,4 +1,7 @@
 require("config.options")
 require("config.keymaps")
 require("config.autocmds")
-require("config.plugins")
+
+require("plugins.theme")
+require("plugins.treesitter")
+require("plugins.files")

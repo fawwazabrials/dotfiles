@@ -3,6 +3,18 @@
     "ashen.nvim": {
       "rev": "bfb04bd50b69d863469b2deb9fb361cf0d945ba7",
       "src": "https://github.com/ficcdaf/ashen.nvim"
+    },
+    "fzf-lua": {
+      "rev": "eabc3960f3b6748f4d799ab7d5774538b5150f4c",
+      "src": "https://github.com/ibhagwan/fzf-lua"
+    },
+    "mini.nvim": {
+      "rev": "0ba9b9911720938f22d7c0bbdd6fd116888f6ddd",
+      "src": "https://github.com/nvim-mini/mini.nvim"
+    },
+    "nvim-treesitter": {
+      "rev": "0ea9b65612c28ea189430686c57c37df9b0b9551",
+      "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     }
   }
 }
