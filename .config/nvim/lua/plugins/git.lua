@@ -1,0 +1,15 @@
+vim.pack.add({ "https://github.com/lewis6991/gitsigns.nvim" })
+
+local gitsigns = require("gitsigns")
+gitsigns.setup()
+
+vim.keymap.set("n", "]c", function()
+	gitsigns.nav_hunk("next")
+end, { desc = "Next change" })
+vim.keymap.set("n", "[c", function()
+	gitsigns.nav_hunk("prev")
+end, { desc = "Previous change" })
+vim.keymap.set("n", "<leader>gp", gitsigns.preview_hunk, { desc = "Preview change" })
+vim.keymap.set("n", "<leader>gs", gitsigns.stage_hunk, { desc = "Stage or unstage change" })
+vim.keymap.set("n", "<leader>gr", gitsigns.reset_hunk, { desc = "Undo change" })
+vim.keymap.set("n", "<leader>gb", gitsigns.blame_line, { desc = "Who changed this line" })

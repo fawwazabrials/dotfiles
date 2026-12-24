@@ -25,7 +25,6 @@ require("mason-lspconfig").setup({
     "gopls",         -- Go
     "clangd",        -- C, C++
     "rust_analyzer", -- Rust
-    "jdtls",         -- Java
     "lua_ls", "bashls", "jsonls", "yamlls",
     "tombi",         -- TOML
     "dockerls", "marksman",
