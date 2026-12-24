@@ -16,7 +16,11 @@ require("blink.cmp").setup({
           { "kind", "source_name", gap = 1 },
         },
         components = { -- name plus parameters
-          label = { text = function(ctx) return ctx.label .. ctx.label_detail .. require("config.signature")(ctx) end },
+          label = {
+            text = function(ctx)
+              return ctx.label .. ctx.label_detail .. require("config.signature")(ctx)
+            end,
+          },
         },
       },
     },
@@ -27,10 +31,16 @@ require("blink.cmp").setup({
 
 -- Popup colors: same background as the editor
 local colors = {
-  Menu = "Normal", MenuBorder = "FloatBorder",
-  Doc = "Normal", DocBorder = "FloatBorder", DocSeparator = "FloatBorder",
-  SignatureHelp = "Normal", SignatureHelpBorder = "FloatBorder",
-  Kind = "Type", Source = "Comment", LabelDescription = "Comment",
+  Menu = "Normal",
+  MenuBorder = "FloatBorder",
+  Doc = "Normal",
+  DocBorder = "FloatBorder",
+  DocSeparator = "FloatBorder",
+  SignatureHelp = "Normal",
+  SignatureHelpBorder = "FloatBorder",
+  Kind = "Type",
+  Source = "Comment",
+  LabelDescription = "Comment",
 }
 for part, group in pairs(colors) do
   vim.api.nvim_set_hl(0, "BlinkCmp" .. part, { link = group })

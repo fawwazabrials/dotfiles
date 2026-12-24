@@ -13,5 +13,5 @@ dynamic_padding = true
 [keyboard]
 bindings = [
     { key = "Enter", mods = "Control", action = "ToggleMaximized" },
-    { key = "W", mods = "Control", action = "Quit" }
+    { key = "W", mods = "Control|Shift", action = "Quit" }
 ]

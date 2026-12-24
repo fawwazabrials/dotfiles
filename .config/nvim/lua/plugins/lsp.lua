@@ -18,16 +18,22 @@ vim.lsp.config("lua_ls", {
 require("mason").setup()
 require("mason-lspconfig").setup({
   ensure_installed = {
-    "tsc",           -- TypeScript, JavaScript
-    "html", "cssls", "tailwindcss",
-    "pyright",       -- Python: types and completion
-    "ruff",          -- Python: linting and formatting
-    "gopls",         -- Go
-    "clangd",        -- C, C++
+    "tsc", -- TypeScript, JavaScript
+    "html",
+    "cssls",
+    "tailwindcss",
+    "pyright", -- Python: types and completion
+    "ruff", -- Python: linting and formatting
+    "gopls", -- Go
+    "clangd", -- C, C++
     "rust_analyzer", -- Rust
-    "lua_ls", "bashls", "jsonls", "yamlls",
-    "tombi",         -- TOML
-    "dockerls", "marksman",
+    "lua_ls",
+    "bashls",
+    "jsonls",
+    "yamlls",
+    "tombi", -- TOML
+    "dockerls",
+    "marksman",
   },
 })
 

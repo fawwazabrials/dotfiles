@@ -10,10 +10,10 @@ require("mini.tabline").setup()
 
 -- Alt+1 to Alt+9 jump to an open file
 for i = 1, 9 do
-	vim.keymap.set("n", "<A-" .. i .. ">", function()
-		local buf = vim.fn.getbufinfo({ buflisted = 1 })[i]
-		if buf then
-			vim.api.nvim_set_current_buf(buf.bufnr)
-		end
-	end, { desc = "Go to open file " .. i })
+  vim.keymap.set("n", "<A-" .. i .. ">", function()
+    local buf = vim.fn.getbufinfo({ buflisted = 1 })[i]
+    if buf then
+      vim.api.nvim_set_current_buf(buf.bufnr)
+    end
+  end, { desc = "Go to open file " .. i })
 end

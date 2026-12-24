@@ -2,7 +2,7 @@
 	name = Fawwaz Abrial Saffa
 	email = 29395819+fawwazabrials@users.noreply.github.com
 [core]
-	editor = vim
+	editor = nvim
 	autocrlf = input
 	pager = vim -
 [credential]
