@@ -1,13 +1,23 @@
 [user]
 	name = Fawwaz Abrial Saffa
 	email = 29395819+fawwazabrials@users.noreply.github.com
-[credential "https://github.com"]
-	helper = 
-	helper = !/usr/bin/gh auth git-credential
-[credential "https://gist.github.com"]
-	helper = 
-	helper = !/usr/bin/gh auth git-credential
 [core]
 	editor = vim
 	autocrlf = input
 	pager = vim -
+[credential]
+	helper =
+	helper = /usr/bin/git-credential-manager
+	credentialStore = secretservice
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+[fetch]
+	prune = true
+[push]
+	autoSetupRemote = true
+[rerere]
+	enabled = true
+[include]
+	path = ~/.gitconfig.local
