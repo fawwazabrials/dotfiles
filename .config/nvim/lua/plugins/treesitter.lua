@@ -22,6 +22,7 @@ require("nvim-treesitter").install({
   "cpp",
   "rust",
   "java",
+  "dart",
   "bash",
   "zsh",
   "json",
