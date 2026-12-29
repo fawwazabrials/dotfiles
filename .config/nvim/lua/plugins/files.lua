@@ -12,6 +12,7 @@ files.setup({
   windows = { preview = true, width_focus = 30, width_preview = 60 },
   options = { permanent_delete = false }, -- deleted files go to a trash folder
 })
+require("config.files_git") -- show which files changed in Git
 
 vim.keymap.set("n", "<leader>f", function()
   local path = vim.api.nvim_buf_get_name(0)
