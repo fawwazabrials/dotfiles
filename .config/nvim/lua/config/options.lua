@@ -14,9 +14,11 @@ vim.o.scrolloff = 8 -- keep 8 lines visible around the cursor
 vim.o.signcolumn = "yes" -- left column for error and Git marks
 vim.o.splitright = true -- new splits open right
 vim.o.splitbelow = true -- and below
-vim.o.winbar = "%=%m %f" -- file name at the top right
+-- file name at the top right, and "recording @a" while recording a macro
+vim.o.winbar = "%=%{reg_recording() == '' ? '' : 'recording @' .. reg_recording() .. '  '}%m %f"
 
 vim.o.clipboard = "unnamedplus" -- share the system clipboard
 vim.o.undofile = true -- keep undo history after closing
 
 vim.opt.fillchars:append({ eob = " " }) -- no ~ after the end of the file
+vim.o.cmdheight = 0 -- show the command line only while typing in it

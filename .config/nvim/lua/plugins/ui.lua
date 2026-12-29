@@ -12,6 +12,15 @@ require("which-key").add({
 require("mini.statusline").setup()
 require("mini.tabline").setup()
 
+-- Make the current file stand out in the top bar
+for _, group in ipairs({ "MiniTablineCurrent", "MiniTablineModifiedCurrent" }) do
+  vim.api.nvim_set_hl(0, group, { fg = "#121212", bg = "#D87C4A", bold = true })
+end
+
+-- Show messages in the bottom right corner instead of a "Press ENTER" prompt
+-- Experimental in Neovim, so delete this line if an update breaks it
+require("vim._core.ui2").enable({ msg = { targets = "msg" } })
+
 -- Alt+1 to Alt+9 jump to an open file
 for i = 1, 9 do
   vim.keymap.set({ "n", "i" }, "<A-" .. i .. ">", function()
