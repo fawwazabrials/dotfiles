@@ -10,7 +10,14 @@ require("which-key").add({
 
 -- Status line at the bottom, open files at the top
 require("mini.statusline").setup()
-require("mini.tabline").setup()
+local tabline = require("mini.tabline")
+tabline.setup({
+  -- Put a dot after files with unsaved changes
+  format = function(buf_id, label)
+    local dot = vim.bo[buf_id].modified and "● " or ""
+    return tabline.default_format(buf_id, label) .. dot
+  end,
+})
 
 -- Make the current file stand out in the top bar
 for _, group in ipairs({ "MiniTablineCurrent", "MiniTablineModifiedCurrent" }) do
